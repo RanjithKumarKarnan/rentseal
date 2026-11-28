@@ -15,9 +15,9 @@
  * rating higher than Google shows is not.
  */
 export const GOOGLE_RATING = {
-  rating: 4.8,
+  rating: 4.9,
   count: 54,
-  asOf: "2026-11-18",
+  asOf: "2026-11-28",
   /** The listing itself, by its Maps CID, so "Read all reviews" lands on it. */
   url: "https://maps.google.com/?cid=1949283509766650189",
 } as const;
